@@ -1,0 +1,66 @@
+{
+  "0203": {
+    "url": "https://bergenfieldnj.gov/wp-content/uploads/2026/05/2026-Municipal-Budget-As-Adopted.pdf",
+    "total": 50733205, "totalPage": 56, "offset": 0, "levy": 37083331,
+    "cap": {"page":8, "netPrior":33784334, "exclusions":1374834, "cancelled":0, "newValue":7813200, "priorRate":1238, "bank":1151749, "maximum":37083331.10},
+    "safetyPage": 27,
+    "police": {"Salaries and wages":8890000, "Other expenses":218250},
+    "fire": {"Salaries and wages":966500, "Other expenses":228650, "Hydrants":262989, "Fire officials’ wages":149400, "Fire officials’ expenses":16050}
+  },
+  "0208": {
+    "url": "https://www.cresskillboro.com/index.php/government/budgets/2026-1/1587-2026-adopted-budget/file",
+    "total": 27842059, "totalPage": 57, "offset": 2322, "levy": 19974727,
+    "note": "The Body Armor Fund revenue on page 20 (10-505) funds Body Armor Replacement on page 48 (41-505). The user-friendly budget places it in the public and private offsets column under Unclassified.",
+    "summary": "https://www.cresskillboro.com/index.php/government/budgets/2026-1/1586-2026-user-friendly-budget/file#page=4",
+    "cap": {"page":8, "netPrior":18999381, "exclusions":799896, "cancelled":0, "newValue":38297329, "priorRate":698, "bank":0, "maximum":20446579.98},
+    "safetyPage": 27,
+    "police": {"Regular wages":4615000, "School marshals":336000, "Special officers":10000, "Class 3 officers":20000, "Other expenses":210750},
+    "fire": {"Salaries and wages":1175000, "Other expenses":190450, "Hydrants":170000}
+  },
+  "0219": {
+    "url": "https://www.fortleenj.org/DocumentCenter/View/10404/2026-Adopted-Muncipal-Budget",
+    "total": 104868800.32, "totalPage": 61, "offset": 1413453.32, "levy": 78537399.91,
+    "note": "Public and private revenue on page 25 matches the offset programs on page 54 (40-999). The adopted totals on pages 81–82 include both sides.",
+    "cap": {"page":12, "netPrior":74290154.26, "exclusions":5370465, "cancelled":987941, "newValue":29799700, "priorRate":1103, "bank":0, "maximum":80487172.04},
+    "safetyPage": 32,
+    "police": {"Salaries and wages":18601113, "Other expenses":1068250, "Equipment":10000},
+    "fire": {"Fire prevention wages":1694435, "Fire prevention expenses":85000, "Fire protection wages":1443044, "Fire protection expenses":385000}
+  },
+  "0246": {
+    "url": "https://www.paramusborough.gov/Archive/ViewFile/Item/628",
+    "total": 98134489, "totalPage": 61, "offset": 762015, "levy": 68464329,
+    "note": "Pages 52–54 show programs funded by public and private revenues (40-999). The adoption resolution on pages 86–87 includes the matching revenue and spending.",
+    "cap": {"page":12, "netPrior":64441929, "exclusions":4518451, "cancelled":1103, "newValue":265672624, "priorRate":512, "bank":0, "maximum":71608359.41},
+    "safetyPage": 32,
+    "police": {"Salaries and wages":19418500, "Other expenses":332400},
+    "fire": {"Salaries and wages":1290000, "Other expenses":316075, "Inspection wages":625000, "Inspection expenses":19600}
+  },
+  "0251": {
+    "url": "https://www.ridgewoodnj.net/ArchiveCenter/ViewFile/Item/129",
+    "total": 66933466.95, "totalPage": 56, "offset": 140573, "levy": 43979197.01,
+    "note": "The user-friendly budget identifies $50,573 for health and human services and $90,000 for parks on page 4. Page 3 shows the matching additional revenue. The adopted total is $0.05 below the state revenue summary. The adopted levy on page 23 is $0.99 below the state levy. We use the filing for adopted figures and the cap calculation.",
+    "summary": "https://www.ridgewoodnj.net/ArchiveCenter/ViewFile/Item/128#page=4",
+    "cap": {"page":8, "netPrior":42251311.27, "exclusions":701199, "cancelled":0, "newValue":15222700, "priorRate":689, "bank":201777, "maximum":44104197.90},
+    "safetyPage": 27,
+    "police": {"Salaries and wages":7707252.27, "Other expenses":1178379},
+    "fire": {"Salaries and wages":7235420.99, "Other expenses":283743.01, "Workplace safety":25450}
+  },
+  "0231": {
+    "url": "https://lodi-nj.org/Home/DownloadDocument?docId=58f85734-ab33-44e4-af58-42892e596de9",
+    "total": 35464361.56, "totalPage": 61, "levy": 24833525.73, "library": 1290408.40,
+    "summaryLines": {"within":28131453.20, "outside":3302448.24, "programs":209573.55, "capital":250000, "debt":3103955.63, "deferred":375930.94, "reserve":91000},
+    "cap": {"page":12, "netPrior":22314397.79, "exclusions":2244575, "cancelled":0, "newValue":3948300, "priorRate":1012, "bank":0, "maximum":25045217.54},
+    "safetyPage": 31,
+    "police": {"Department wages":7900000, "Department expenses":260000, "Clerical wages":85000, "Crossing guard wages":505000, "Crossing guard expenses":4750, "School security wages":470000, "Dispatch expenses":320000},
+    "fire": {"Department expenses":110000, "Prevention wages":321000, "Prevention expenses":23750}
+  },
+  "0269": {
+    "url": "https://www.woodridgenj.gov/_Content/pdf/budgets/Adopted-Budget-2026.pdf",
+    "total": 33790364, "totalPage": 61, "levy": 17585450, "library": 795454,
+    "summaryLines": {"within":20019207, "outside":2726269, "programs":56202, "capital":25000, "debt":10041986, "deferred":156700, "reserve":765000},
+    "cap": {"page":12, "netPrior":16459375, "exclusions":714448, "cancelled":2, "newValue":1679700, "priorRate":1094, "bank":286786, "maximum":17808170.42},
+    "safetyPage": 31,
+    "police": {"Department wages":5610000, "Department expenses":230000, "ADAC program":5000},
+    "fire": {"Department wages":180000, "Department expenses":175000, "Hydrants":115000, "Fire official wages":85000, "Fire official expenses":15000}
+  }
+}
